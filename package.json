@@ -1,0 +1,28 @@
+{
+  "name": "@marioluna555/n8n-sdk",
+  "version": "1.0.1",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/quiiven/n8n-sdk.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "description": "SDK for the N8N API",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch"
+  },
+  "dependencies": {
+    "axios": "^1.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.39",
+    "typescript": "^5.4.0"
+  }
+}
